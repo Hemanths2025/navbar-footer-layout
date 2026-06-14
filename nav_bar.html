@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar and Footer</title>
+
+    <style>   
+        * {
+            margin:0;
+            padding: 0;
+            
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #333;
+            padding: 15px 30px;
+        }
+        .logo{
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .nav-links{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links li a{
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .nav-links li a:hover{
+            color: #f0a500;
+        }
+        .content{
+            padding: 40px;
+            text-align: center;
+        }
+        .footer{
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            position:fixed;
+            padding: 15px;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">MyWebsite</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="content">
+        <h1>Welcome to My Website</h1>
+        <p>This is a simple layout.</p>
+    </div>
+    <footer class="footer">
+        <p>© 2026 MyWebsite. Getskilled material. 
+        </p>
+    </footer>
+
+</body>
+</html>
